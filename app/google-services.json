@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16004762393",
+    "project_id": "learnlink-61608",
+    "storage_bucket": "learnlink-61608.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16004762393:android:dffb722c3ab9aa29fb9388",
+        "android_client_info": {
+          "package_name": "com.example.learnlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBre4w3DQqon12ilGOckgTJsW5-sDYCaT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
